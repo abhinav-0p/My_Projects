@@ -91,3 +91,12 @@ tfidf_matrix.npz                         show posters in a 5 x 2 grid
 
 - Dataset: [TMDB + IMDB Merged Movies Dataset](https://www.kaggle.com/datasets/ggtejas/tmdb-imdb-merged-movies-dataset) by ggtejas on Kaggle (license: CC BY-NC-SA 4.0)
 - Poster images are loaded from the TMDB image server. This product uses TMDB data but is not endorsed or certified by TMDB.
+
+
+## Live Demo
+
+Check out the deployed app on Streamlit Community Cloud:
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cinematch-n.streamlit.app/)
+
+Or open it directly: [Movie Recommendation System](https://cinematch-n.streamlit.app/)
