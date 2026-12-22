@@ -1,4 +1,5 @@
 import streamlit as st
+from pathlib import Path
 import joblib
 import difflib
 import scipy.sparse as sp
@@ -8,10 +9,12 @@ st.set_page_config(page_title="🎬 CineMatch", layout="wide")
 
 IMG_URL = "https://image.tmdb.org/t/p/w500"
 
+BASE_DIR = Path(__file__).resolve().parent
+
 @st.cache_resource
 def load_data():
-    movies = joblib.load("movies.pkl")
-    vector_tags = sp.load_npz("tfidf_matrix.npz")
+    movies = joblib.load(BASE_DIR / "movies.pkl")
+    vector_tags = sp.load_npz(BASE_DIR / "tfidf_matrix.npz")
     title_map = dict(zip(movies["title"].str.lower(), movies["title"]))
     return movies, vector_tags, title_map
 
